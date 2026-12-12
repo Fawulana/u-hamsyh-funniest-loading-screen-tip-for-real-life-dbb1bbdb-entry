@@ -1,0 +1,7 @@
+# Funniest Loading Screen Tip for Real Life
+
+[![make.fun · u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb.svg)](https://make.fun/bounty/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/Fawulana/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/Fawulana/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb)
+
+A tiny deterministic Python program that writes one fake-helpful loading-screen tip about surviving everyday adult life to `/output/entry.txt`. The line turns on a small, familiar fridge chore: undated leftovers and the chicken that was definitely getting eaten tomorrow. It uses only the standard library, runs offline, and produces identical output on every run.
